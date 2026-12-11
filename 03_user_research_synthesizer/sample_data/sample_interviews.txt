@@ -1,0 +1,52 @@
+SAMPLE RESEARCH NOTES — SYNTHETIC DATA FOR DEMO/TESTING ONLY.
+These are fictional interview notes and support tickets written for
+this project. They are not real users and must not be presented as
+real research. The company is fictional (Northwind Robotics, the same
+fictional company as Projects 01 and 02), and the product under study
+is its expense app, "Northwind Spend", used by finance teams at
+logistics customers. Real notes are messy — typos, half-sentences,
+mixed sentiment — so these are too, on purpose.
+
+Interview 1 — Priya Sharma, Finance Manager, Acme Logistics
+Date: 2026-11-04
+Getting started took forever — it took us three weeks to get the team set up, and the invite emails went to spam for half the finance team. I was so frustrated by the setup, I almost gave up and went back to spreadsheets. Once we were in, the approval flow actually makes sense, I like that part. The per-user price is fine for us, but the annual billing caught us by surprise — nobody told us it was annual only. I wish there was a way to bulk-approve expenses at month end instead of one by one.
+
+Interview 2 — Marcus Webb, Operations Lead, Harbor Freight Co.
+Date: 2026-11-05
+The app is slow when I open a month with a lot of receipts — it takes like 20 seconds to load, sometimes it just freezes. My drivers can't wait that long at the counter, it's embarrassing. We need it to sync with QuickBooks — right now someone re-types every expense, that's a whole afternoon a week. Would love an export to CSV that actually keeps the categories. The dashboard is fine but I can't build the one report my boss asks for.
+
+Interview 3 — Dana Kim, Controller, Meridian Supply
+Date: 2026-11-06
+Sign up was easy, honestly — the tutorial walked me through it in ten minutes. I do worry about who can see what — permissions feel all-or-nothing, and our auditors will ask about that. For a team our size the plan is expensive once you add the approvers. We need SSO. Our IT policy won't let us roll out another password login.
+
+Interview 4 — Luis Ferreira, Warehouse Manager, Beacon Distribution
+Date: 2026-11-07
+Most of my team is on the warehouse floor, they only have their phones. The mobile app crashes when they try to photograph a receipt. Photographing receipts is slow, and half the time the photo doesn't attach. It's confusing — my guys keep asking me why the receipt disappeared. I opened a support ticket and waited two days for a reply. By then we'd already worked around it.
+
+Interview 5 — Aisha Bello, Finance Analyst, Northgate Retail
+Date: 2026-11-10
+I need a monthly report by cost centre, and the dashboard just doesn't do it — I export everything and rebuild it in Excel. Export to Excel works, but the columns come out in a different order every time, so my macros break. Onboarding was fine for me, but I watched three new hires get stuck on the same step — the bank verification screen. It just says 'error' with no explanation. Wish the approval reminders went to Slack instead of email — nobody reads those emails.
+
+Interview 6 — Tom O'Neill, CFO, Cascade Transport
+Date: 2026-11-11
+The pricing is the blocker for us. At our headcount the per-seat cost adds up fast, and the annual plan is a big cheque to sign before we've proved value. Security review is still open — I need to know where the data is stored and who has access before I sign off. Getting the first department live took six weeks, mostly waiting on the data import.
+
+Interview 7 — Grace Liu, AP Manager, Summit Foods
+Date: 2026-11-12
+The setup wizard is actually good — we were live in two days, and the invite flow worked. Support has been great, honestly — the chat team answered in ten minutes and fixed the duplicate receipts. It's fast enough for us, no complaints there. Would love recurring expenses — we pay the same vendors every month and I re-enter them every time.
+
+Interview 8 — Raj Patel, Finance Director, Bluepeak Logistics
+Date: 2026-11-13
+First week was rough — nobody could figure out how to submit an expense, and the help articles didn't match the screens. I can't tell if an expense was approved or still sitting somewhere. That's the single most confusing part. The reports are the reason we bought it, and they're good — I can finally see spend by department without asking finance for a dump. We connected it to Slack for approvals, that part was painless, which surprised me.
+
+Ticket 4821 — Dana Kim, Meridian Supply
+Date: 2026-11-06
+Receipt upload keeps failing with 'file too large' even for a 2MB photo. Tried three times. Can someone help? Upload is slow on our office wifi, but that might be us.
+
+Ticket 4830 — Luis Ferreira, Beacon Distribution
+Date: 2026-11-08
+Still waiting on a reply to my ticket from Monday about missing receipts — this is frustrating, it's the second time I've had to chase support.
+
+Ticket 4844 — Priya Sharma, Acme Logistics
+Date: 2026-11-12
+We were charged for 12 seats but only 9 people use the product. Billing says the annual plan can't be adjusted mid-year — is that right? Please add a way to remove seats mid-year.
