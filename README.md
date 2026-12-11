@@ -11,7 +11,6 @@ its costs, risks, and limitations. Focus: **finance and product-building**.
 | 02 | [Earnings Call Analyst](02_earnings_call_analyst/) | Single agent, structured output | ✅ v1 built — extractive structured report, cited to speaker segments; tests passing |
 | 03 | [User Research Synthesizer](03_user_research_synthesizer/) | RAG over messy qualitative data | ✅ v1 built — interview notes / tickets clustered into counted themes with evidence quotes and grounded opportunities; 13/13 tests passing |
 | 04 | Investment Research Team | Multi-agent team with a risk/critic agent | Planned |
-| 05 | PRD Critic / Launch Intelligence | Multi-agent + web research | Planned |
 | 06 | Fraud Investigation Agent (synthetic data) | Tools + human-in-the-loop | Planned |
 | 07 | Always-on Earnings Radar | Scheduled / always-on agents | Planned |
 | 08 | Trust & Evals Kit | Evals, cost/latency, citation checking | Planned |
